@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AeroSim 154</title>
+<meta name="description" content="Simulação educacional dos requisitos de projeto de aeródromos do RBAC nº 154.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='5' fill='%23173a4a'/><path d='M16 4v5m0 4v6m0 4v5' stroke='%23fff' stroke-width='3'/></svg>">
+<link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+<a class="pular" href="#conteudo" onclick="document.getElementById('conteudo').focus();return false">Ir para o conteúdo</a>
+<header id="cabecalho">
+  <a class="marca" href="#visao">AeroSim 154<small id="versao">RBAC nº 154</small></a>
+  <div class="cenarios" role="group" aria-label="Cenário em edição"><button type="button" data-cenario="A" aria-pressed="true">Cenário A</button><button type="button" data-cenario="B" aria-pressed="false">Cenário B</button></div>
+  <div class="arquivo"><button type="button" data-acao="exemplo">Exemplo</button><button type="button" data-acao="vazio">Novo</button><button type="button" data-acao="abrir">Abrir</button><button type="button" data-acao="salvar">Salvar</button><input id="arquivo" type="file" accept=".json,application/json" aria-label="Abrir configuração" hidden></div>
+</header>
+<p id="nota-oficial">Ferramenta acadêmica e não oficial. Os resultados são preliminares e não substituem projeto, estudo aeronáutico ou decisão da ANAC. <a href="#metodologia">Limitações</a></p>
+<nav id="menu" aria-label="Páginas"></nav>
+<div id="corpo">
+  <div id="inconsistencias" role="status" hidden></div>
+  <main id="conteudo" tabindex="-1"><p class="vazio">Carregando a base normativa…</p></main>
+</div>
+<div id="aviso-acao" role="status" hidden></div>
+<div id="impressao" aria-hidden="true"></div>
+<noscript><p>O AeroSim 154 precisa de JavaScript.</p></noscript>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

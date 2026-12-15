@@ -1,0 +1,3 @@
+{ "name": "aerosim-154", "version": "1.0.0", "private": true, "type": "module", "description": "Ferramenta educacional de simulação dos requisitos do RBAC 154", "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": { "start": "node scripts/servidor.mjs", "test": "node --test \"testes/*.test.mjs\"", "validar": "node scripts/validar.mjs" } }
